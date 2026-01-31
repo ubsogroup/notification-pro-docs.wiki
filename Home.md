@@ -1,4 +1,5 @@
-This is the homepage of wiki for Notification PRO ‐ Storefront Notification System Documentation
+# Notification PRO
+
 Drive more sales with customizable storefront notifications. This documentation covers everything you need to install, configure, and optimize Notification PRO for your Shopify store.
 
 ---
