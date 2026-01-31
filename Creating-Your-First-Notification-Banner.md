@@ -9,7 +9,7 @@ This task walks you through creating and publishing your first notification bann
 ---
 
 ## Video Tutorial
-*點擊圖片在 Youtube 觀看*
+*Click to watch on Youtube*
 
 [![如何安装通知小部件](https://img.youtube.com/vi/KvVDLxzEsJ0/0.jpg)](https://www.youtube.com/watch?v=KvVDLxzEsJ0)
 
