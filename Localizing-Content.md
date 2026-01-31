@@ -1,122 +1,139 @@
-# Localizing Content
+# UAT & Previewing
 
-**Topic Type:** Task  
-**Difficulty:** Advanced  
-**Estimated Time:** 30 minutes
+**Topic Type:** Task   
+**Difficulty:** Intermediate  
+**Estimated Time:** 15 minutes
 
 ## Summary
 
-This task explains how to set up multi-language notifications for international stores. You'll learn to create language-specific content, configure language detection, and manage translations for customers in different regions.
+This task covers User Acceptance Testing (UAT) and previewing notifications before publishing them live. You'll learn to test notifications in a safe environment, identify issues, and ensure quality before customer-facing deployment.
 
 ## Prerequisites
 
-- Notification PRO Pro plan (localization is Pro feature)
-- Store with multiple language/market settings
-- Translations prepared for target languages
-- Understanding of target markets
+- Notification created and configured
+- Access to test environment or preview mode
+- Testing checklist prepared
+- Multiple devices/browsers for testing
 
 ## Steps
 
-### Step 1: Enable Localization
+### Step 1: Enable Preview Mode
 
-1. Open Notification PRO settings
-2. Navigate to "Localization" tab
-3. Toggle "Enable Multi-Language Notifications" ON
-4. Select language detection method:
-   - Browser language (automatic)
-   - Shopify market (recommended)
-   - Manual language selector
+1. In notification editor, click "Preview Mode"
+2. Notification gets preview URL: `?npro_preview=notif_123`
+3. Share preview link with team (doesn't show to public)
 
-### Step 2: Add Language Variants
+### Step 2: Desktop Testing
 
-1. Edit existing notification
-2. Click "Add Language Variant"
-3. Select language (e.g., Spanish, French, German)
-4. Enter translated content:
-   - Title (translated)
-   - Message (translated)
-   - CTA buttons (translated)
+1. Open preview link on desktop browser
+2. Test all functionality:
+   - Icon appears in header
+   - Red dot indicator displays
+   - Dropdown opens on click
+   - Content renders correctly
+   - CTAs link to correct pages
+   - Animations smooth (if enabled)
 
-Example:
+### Step 3: Mobile Testing
+
+1. Open preview link on mobile device
+2. Check mobile-specific issues:
+   - Icon visible and tappable
+   - Dropdown fits screen width
+   - Text readable without zooming
+   - Buttons large enough to tap
+   - No horizontal scroll
+   - Works in portrait and landscape
+
+### Step 4: Cross-Browser Testing
+
+Test in:
+- Chrome (latest)
+- Firefox (latest)
+- Safari (latest)
+- Edge (latest)
+- Mobile Safari (iOS)
+- Chrome Mobile (Android)
+
+### Step 5: Content Review
+
+UAT Checklist:
 ```
-English: "Summer Sale: 50% Off!"
-Spanish: "Venta de Verano: ¡50% de Descuento!"
-French: "Soldes d'été : 50% de Réduction!"
-German: "Sommerschlussverkauf: 50% Rabatt!"
+Content:
+[ ] Title free of typos
+[ ] Message clear and concise
+[ ] Links go to correct destinations
+[ ] CTAs have action-oriented text
+[ ] Emojis display correctly
+[ ] Special characters render properly
+
+Design:
+[ ] Colors match brand
+[ ] Fonts consistent with store
+[ ] Icon appropriate for message
+[ ] Spacing and alignment correct
+[ ] Mobile responsive
+
+Functionality:
+[ ] Notification dismisses properly
+[ ] Click tracking works
+[ ] Scheduled timing correct
+[ ] Language variants display
+[ ] Analytics recording events
 ```
 
-### Step 3: Configure Language Rules
+### Step 6: Stakeholder Review
 
-1. Set fallback language (default: English)
-2. Configure display rules:
-   - Show Spanish variant to ES market
-   - Show French variant to FR/CA markets
-   - Show default for unsupported languages
+1. Share preview link with:
+   - Marketing team
+   - Design team
+   - Store owner
+2. Collect feedback
+3. Make revisions
+4. Re-preview until approved
 
-### Step 4: Test Language Switching
+### Step 7: Final Pre-Launch Check
 
-1. Use browser language switcher or VPN
-2. Verify correct language displays
-3. Test all translations for accuracy
-4. Check special characters render correctly
-
-### Step 5: Manage Translation Workflow
-
-1. Export notification content for translation
-2. Use translation management system (optional)
-3. Import translated content
-4. Review and approve translations
-
-### Step 6: Handle RTL Languages
-
-For Arabic, Hebrew, etc.:
-1. Enable RTL support
-2. Adjust text alignment (right-to-left)
-3. Mirror icon positions
-4. Test thoroughly
-
-### Step 7: Publish Localized Notifications
-
-1. Review all language variants
-2. Test in each target market
-3. Publish globally
-4. Monitor analytics by language/region
+1. Verify all feedback implemented
+2. Test one more time end-to-end
+3. Check scheduled dates/times
+4. Confirm target audience settings
+5. Ready to publish!
 
 ## Result
 
-After localization:
+After UAT and previewing:
 
-✅ Notifications display in customer's language  
-✅ Seamless experience for international customers  
-✅ Increased engagement in non-English markets  
-✅ Professional multilingual presence  
-✅ Easy translation management
+✅ Notification tested across devices/browsers  
+✅ Content reviewed and approved  
+✅ Issues identified and fixed  
+✅ Stakeholder sign-off received  
+✅ Confidence in quality before launch
 
 ## Example
 
-**Multi-Language Campaign:**
+**UAT Process for Holiday Campaign:**
 
-English (Default):
-- Title: "🎉 Black Friday Sale: Up to 70% Off!"
-- Message: "Biggest sale of the year! Shop now."
-- CTA: "Shop Now"
+Day 1: Preview created
+- Marketing reviews content → Requests title change
+- Designer reviews styling → Suggests darker blue
 
-Spanish (ES, MX, AR):
-- Title: "🎉 Venta Black Friday: ¡Hasta 70% de Descuento!"
-- Message: "¡La venta más grande del año! Compra ahora."
-- CTA: "Comprar Ahora"
+Day 2: Revisions made
+- New preview shared
+- Mobile testing reveals button too small
+- Fixed: Increased button size to 48px
 
-French (FR, CA):
-- Title: "🎉 Soldes Black Friday : Jusqu'à 70% de Réduction!"
-- Message: "La plus grande vente de l'année! Achetez maintenant."
-- CTA: "Acheter Maintenant"
+Day 3: Final approval
+- All stakeholders approve
+- Cross-browser testing complete
+- Scheduled for launch
 
-Results:
-- English markets: 12% CTR
-- Spanish markets: 18% CTR (higher engagement with native language!)
-- French markets: 15% CTR
+Day 4: Launch
+- Notification goes live
+- No issues reported
+- High engagement from day one
 
 ## Related Topics
 
 - [Creating Your First Notification Banner](Creating-Your-First-Notification-Banner)
-- [Configuration Reference Guide](Configuration-Reference-Guide)
+- [Managing Active Notifications](Managing-Active-Notifications)
