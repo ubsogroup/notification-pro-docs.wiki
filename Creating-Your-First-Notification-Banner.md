@@ -269,24 +269,6 @@ Schedule: November 27-30, 2026
 
 ---
 
-## Video Tutorial
-
-Watch this 90-second video tutorial to see the entire process:
-
-[VIDEO EMBED - Creating Your First Notification Banner]
-
-*This is where you'll embed your instructional video for the bonus points.*
-
-**Video covers:**
-- 0:00-0:10 - Introduction
-- 0:10-0:25 - Accessing Notification PRO
-- 0:25-0:45 - Adding content (title, message, link)
-- 0:45-1:00 - Selecting an icon
-- 1:00-1:15 - Previewing
-- 1:15-1:30 - Publishing and verifying
-
----
-
 ## Troubleshooting
 
 **Problem: Notification doesn't appear on my store**
