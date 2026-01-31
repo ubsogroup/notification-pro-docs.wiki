@@ -4,11 +4,16 @@
 **Difficulty:** Beginner  
 **Estimated Time:** 10 minutes
 
+This task walks you through creating and publishing your first notification banner in Notification PRO. By the end of this guide, you will have a live notification appearing in your store's header that promotes a product, sale, or announcement of your choice.
+
 ---
 
-## Summary
+## Video Tutorial
+*點擊圖片在 Youtube 觀看*
 
-This task walks you through creating and publishing your first notification banner in Notification PRO. By the end of this guide, you will have a live notification appearing in your store's header that promotes a product, sale, or announcement of your choice.
+[![如何安装通知小部件](https://img.youtube.com/vi/KvVDLxzEsJ0/0.jpg)](https://www.youtube.com/watch?v=KvVDLxzEsJ0)
+
+
 
 ---
 
