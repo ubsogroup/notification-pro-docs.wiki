@@ -1,7 +1,7 @@
 ## Installation Guide - English Version
 *Click to watch on YouTube*
 
-[![How to install the notification widget](https://shopify-notification-app.herokuapp.com/assets/get-started-thumbnail.74d92bab.jpeg)](https://youtu.be/YOUR_VIDEO_ID)
+[![How to install the notification widget](https://shopify-notification-app.herokuapp.com/assets/get-started-thumbnail.74d92bab.jpeg)](https://www.youtube.com/watch?v=KvVDLxzEsJ0)
 
 
 ---
