@@ -1,7 +1,6 @@
 # Installing Notification PRO
 
 **Topic Type:** Task  
-**Last Updated:** January 30, 2026  
 **Difficulty:** Beginner  
 **Estimated Time:** 5-10 minutes
 
