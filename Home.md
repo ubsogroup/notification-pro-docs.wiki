@@ -63,4 +63,4 @@ Integrate Notification PRO into your workflow with our REST API.
 
 **[Analysis Report: Documentation Planning & Problem Analysis →](Analysis-Report)**
 
-Can't find what you're looking for? Contact support at support@notificationpro.app.
+Can't find what you're looking for? Contact support@notificationpro.app.
