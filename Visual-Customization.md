@@ -1,9 +1,5 @@
 # Visual Customization
 
-**Topic Type:** Task  
-**Difficulty:** Intermediate  
-**Estimated Time:** 20 minutes
-
 ## Summary
 
 This task guides you through customizing the visual appearance of your notifications to match your store's branding. You'll learn to adjust colors, fonts, positioning, and advanced styling to create a cohesive look.
@@ -20,21 +16,23 @@ This task guides you through customizing the visual appearance of your notificat
 ### Step 1: Access Style Settings
 
 1. Open Notification PRO dashboard
-2. Select notification to customize
-3. Click "Style & Appearance" tab
-4. Style editor opens with live preview
+2. Click "Settings" tab
+![Settings tab](https://github.com/ubsogroup/notification-pro-docs/blob/main/images/style%20settings.png?raw=true)
 
-### Step 2: Customize Colors
+### Step 2: Customize Styles
 
-**Notification Background:**
-1. Click color picker next to "Background Color"
-2. Enter hex code (e.g., #FFFFFF) or select from palette
-3. Adjust opacity if needed (0-100%)
+**Notification Header:** the title of the dropdown menu
+1. Font size
+2. Font weight
+3. Font color
+4. Top and bottom paddings
+![[Pasted image 20260207232044.png]]
 
 **Text Colors:**
 1. Title color: Set primary text color
 2. Message color: Set body text color
 3. Ensure contrast ratio meets accessibility standards (4.5:1 minimum)
+![[Pasted image 20260207232101.png]]
 
 **Accent Color:**
 1. Set color for icon, CTA buttons, red dot
