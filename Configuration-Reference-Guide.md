@@ -117,19 +117,6 @@ This comprehensive reference guide documents all configuration fields, settings,
 - ISO 8601: YYYY-MM-DDTHH:MM:SSZ
 - Example: 2026-01-30T14:30:00Z
 - Timezone aware
-
-## Browser Compatibility
-
-| Browser | Minimum Version | Notes |
-|---------|----------------|-------|
-| Chrome | 90+ | Full support |
-| Firefox | 88+ | Full support |
-| Safari | 14+ | Full support |
-| Edge | 90+ | Full support |
-| IE 11 | Partial | Degraded (no animations) |
-| Mobile Safari | iOS 14+ | Full support |
-| Chrome Android | 90+ | Full support |
-
 ## Related Topics
 
 - [Visual Customization](Visual-Customization) - How to apply these settings

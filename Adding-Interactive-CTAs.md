@@ -4,7 +4,6 @@
 **Difficulty:** Intermediate  
 **Estimated Time:** 2 minutes
 
----
 ## Summary
 
 This task shows you how to add interactive Call-to-Action (CTA) buttons to your notifications. CTAs are clickable buttons that appear within the notification dropdown, allowing you to create multiple action options for customers (e.g., "Shop Now", "Learn More", "View Details").

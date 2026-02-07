@@ -1,41 +1,20 @@
 # System Architecture & Data Flow
 
-**Topic Type:** Concept  
-
----
-
 ## Summary
 
 This page explains the technical architecture of the Notification PRO system, including how it integrates with Shopify stores, the data flow from configuration to customer display, and the underlying technologies that power the notification system. Understanding the architecture helps developers troubleshoot issues, optimize performance, and integrate notifications with other systems.
-
----
 
 ## Detailed Overview
 
 ### High-Level Architecture
 
 The Notification PRO system consists of four main components:
-
 1. **Admin Interface** - Configuration UI within Shopify Admin
 2. **Backend API** - Processes and stores notification data
 3. **Frontend Renderer** - Displays notifications on storefront
 4. **Analytics Tracker** - Collects and aggregates user interaction data
-
-```
-[Merchant] 
-    ↓ (creates notification)
-[Shopify Admin Interface]
-    ↓ (saves configuration)
-[Notification PRO Backend API]
-    ↓ (stores in database)
-[Shopify Database]
-    ↓ (loads on page visit)
-[Storefront Theme]
-    ↓ (renders notification)
-[Customer Browser]
-    ↓ (clicks notification)
-[Analytics Tracker]
-```
+![Architecture Diagram](https://raw.githubusercontent.com/ubsogroup/notification-pro-docs/caf131c3410ef34a0e54f774374d13f9716c98a6/Architecture-Diagram.svg)
+*Figure 1: Architecture Diagram of Notification Pro*
 
 ### Integration with Shopify Admin
 
@@ -222,8 +201,6 @@ Not compatible with:
 - Z-index issues with sticky headers (solvable via CSS)
 - Custom fonts may not load if theme blocks external fonts
 
----
-
 ## Example
 
 ### Example: Tracking a Notification Through the System
@@ -291,8 +268,6 @@ analytics.track('notification_click', {
 ```
 
 This flow demonstrates how a notification travels from merchant configuration through the system to customer display and finally to analytics tracking.
-
----
 
 ## Related Topics
 

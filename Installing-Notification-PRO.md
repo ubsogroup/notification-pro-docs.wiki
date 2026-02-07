@@ -1,11 +1,5 @@
 # Installing Notification PRO
 
-**Topic Type:** Task  
-**Difficulty:** Beginner  
-**Estimated Time:** 5-10 minutes
-
----
-
 ## Summary
 
 This task guides you through installing Notification PRO from the Shopify App Store to your Shopify store. By completing these steps, you will have the app installed and ready to create your first notification.
@@ -13,8 +7,6 @@ This task guides you through installing Notification PRO from the Shopify App St
 Watch this less than 2 minutes video on Youtube [Step 1: Installation](https://youtu.be/7gDTbF4P9y8)
 
 [![How to install the notification widget](https://img.youtube.com/vi/7gDTbF4P9y8/0.jpg)](https://youtu.be/7gDTbF4P9y8)
-
----
 
 ## Prerequisites
 
@@ -26,8 +18,6 @@ Before installing Notification PRO, ensure you have:
 - **Internet Browser** - Chrome, Firefox, Safari, or Edge (latest version recommended)
 
 **Note:** You do NOT need coding knowledge to set up the APP.
-
----
 
 ## Steps
 
@@ -42,8 +32,6 @@ Before installing Notification PRO, ensure you have:
    *Alternative:* Navigate directly to [https://apps.shopify.com/](https://apps.shopify.com)
 
 
----
-
 ### Step 2: Find Notification PRO
 
 1. In the Shopify App Store search bar, type: `Notification PRO`
@@ -57,8 +45,6 @@ Before installing Notification PRO, ensure you have:
 4. Click on the app to open its listing page
 
 ![Notification PRO app listing page](https://github.com/ubsogroup/notification-pro-docs/blob/main/images/search%20result.png)
-
----
 
 ### Step 3: Review App Details
 
@@ -76,8 +62,6 @@ Before installing, review the app information:
 3. **Review customer ratings and reviews** to understand other merchants' experiences
 
 ![Notification PRO app listing page](https://github.com/ubsogroup/notification-pro-docs/blob/main/images/Shopify%20Storefront.png)
-
----
 
 ### Step 4: Install the App
 
@@ -98,9 +82,6 @@ Before installing, review the app information:
 
 5. Wait for the installation process (usually 10-30 seconds)
 
-
----
-
 ### Step 5: Complete Initial Setup
 
 1. After installation, you'll be automatically redirected to the Notification PRO welcome screen
@@ -115,9 +96,6 @@ Before installing, review the app information:
 4. Choose your plan (or start with Free plan):
    - Click **"Start with Free"** to use the free tier
    - Or click **"Upgrade to Pro"** to unlock all features
-
-
----
 
 ### Step 6: Enable App Embed (For Online Store 2.0 Themes)
 
@@ -138,8 +116,6 @@ If you're using a modern Shopify theme (Online Store 2.0):
 
 **Note:** If you don't see "App embeds," your theme may be a legacy theme. See [[System Limitations & Dependencies](https://claude.ai/chat/System-Limitations-and-Dependencies#theme-compatibility)](System-Limitations-and-Dependencies#theme-compatibility) for manual integration steps.
 
----
-
 ### Step 7: Access the App from Shopify Admin
 
 1. Return to your Shopify Admin dashboard
@@ -150,8 +126,6 @@ If you're using a modern Shopify theme (Online Store 2.0):
 
 4. Click on **"Notification PRO"** to open the app dashboard
 
-
----
 
 ## Result
 
@@ -165,14 +139,10 @@ After completing these steps, you will have:
 
 You can now proceed to create your first notification banner!
 
----
-
 ## Where to Go Next
 
 - Ready to create? → [[Creating Your First Notification Banner]]
 - Want to understand the system? → [[System Architecture and Data Flow]]
-
----
 
 ## Troubleshooting
 
@@ -185,8 +155,6 @@ You can now proceed to create your first notification banner!
 2. Contact your store owner to grant you permissions
 3. Or ask the store owner to install the app
 
----
-
 **Problem: App doesn't appear in "Apps" list after installation**
 
 *Cause:* Browser cache or installation didn't complete.
@@ -196,8 +164,6 @@ You can now proceed to create your first notification banner!
 2. Log out and log back in
 3. If still missing, try installing again from the App Store
 
----
-
 **Problem: "Theme not compatible" warning appears**
 
 *Cause:* You're using a legacy theme or heavily customized theme.
@@ -206,8 +172,6 @@ You can now proceed to create your first notification banner!
 1. Check [[System Limitations and Dependencies]] for your theme
 2. Contact Notification PRO support for manual integration assistance
 3. Or consider upgrading to an Online Store 2.0 theme
-
----
 
 **Problem: Permission request seems suspicious**
 
@@ -220,8 +184,6 @@ You can now proceed to create your first notification banner!
    - **Analytics**: Required to show notification performance data
 2. These are standard permissions for notification apps
 3. If still concerned, contact Notification PRO support before installing
-
----
 
 ## Related Topics
 

@@ -3,9 +3,6 @@
 
 [![How to install the notification widget](https://img.youtube.com/vi/7gDTbF4P9y8/0.jpg)](https://youtu.be/7gDTbF4P9y8)
 
-
----
-
 ## 安装指南 - 中文
 *點擊圖片在 Youtube 觀看*
 

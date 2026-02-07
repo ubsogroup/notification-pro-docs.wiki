@@ -8,7 +8,7 @@ For users that are not familiar with Shopify, can start from:
 - How your Notification PRO app works inside Shopify
 - How Notification PRO Behaves Inside Shopify
 Then we will discuss the benefits of Notification Pro and comparison between other marketing tools.
----
+
 ## ✔ What is Shopify?
 **Shopify is a cloud-based platform that allows merchants to create and manage their online stores.**  
 It provides:
@@ -95,8 +95,6 @@ Customers see the final notification banner.
 - Quick to set up (no coding required)
 - Professional appearance
 - Measurable results
-
----
 
 ## Related Topics
 

@@ -121,5 +121,5 @@ Result: Automated seasonal marketing with zero manual intervention!
 ## Related Topics
 
 - [Creating Your First Notification Banner](Creating-Your-First-Notification-Banner)
-- [UAT & Previewing](UAT-and-Previewing)
+- [UAT & Previewing](UAT-and-Previewing.md)
 - [Configuration Reference Guide](Configuration-Reference-Guide)

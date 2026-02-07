@@ -4,13 +4,9 @@
 **Difficulty:** Beginner  
 **Estimated Time:** 10 minutes
 
----
-
 ## Summary
 
 This task walks you through creating and publishing your first notification banner in Notification PRO. By the end of this guide, you will have a live notification appearing in your store's header that promotes a product, sale, or announcement of your choice.
-
----
 
 ## Prerequisites
 
@@ -20,8 +16,6 @@ Before creating your first notification, ensure you have:
 - **Decided on Content** - Know what you want to promote (product launch, sale, blog post, etc.)
 - **Destination URL Ready** - Have the link where you want to direct customers (optional but recommended)
 - **Basic Store Knowledge** - Familiar with navigating Shopify Admin
-
----
 
 ## Steps
 
@@ -35,8 +29,6 @@ Before creating your first notification, ensure you have:
 
 4. The Notification PRO dashboard will open, showing your notifications list (currently empty)
 
----
-
 ### Step 2: Start Creating a New Notification
 
 1. On the dashboard, click the **"Create New Notification"** button
@@ -44,8 +36,6 @@ Before creating your first notification, ensure you have:
    - May be labeled "New Notification" or "+ Create"
 
 2. The notification editor will open with a blank form
-
----
 
 ### Step 3: Add Notification Title
 
@@ -63,8 +53,6 @@ Before creating your first notification, ensure you have:
    - "Click here for more information" (not descriptive)
 
 3. **Tip:** Use emojis sparingly to add visual interest (1-2 per title maximum)
-
----
 
 ### Step 4: Write Notification Message
 
@@ -84,8 +72,6 @@ Before creating your first notification, ensure you have:
    - Be specific about the offer ("40% off" not "big discount")
    - Keep it mobile-friendly (under 150 characters)
 
----
-
 ### Step 5: Add Destination Link
 
 1. Click in the **"Link URL"** field (optional but highly recommended)
@@ -100,20 +86,16 @@ Before creating your first notification, ensure you have:
    **Option B: Link to a Product**
    - Go to **Products** in Shopify
    - Open the product you want to promote
-   - Copy the product URL
-   - Paste into Link URL field
+   - Copy the product URL and paste into Link URL field
 
    **Option C: Link to a Blog Post**
    - Navigate to **Online Store** → **Blog Posts**
-   - Copy the blog post URL
-   - Paste into Link URL field
+   - Copy the blog post URL and paste into Link URL field
 
    **Option D: External Link**
    - Enter any external URL (e.g., YouTube video, Instagram page)
 
 3. **Optional:** Check **"Open in new tab"** if linking to external site
-
----
 
 ### Step 6: Choose an Icon
 
@@ -145,8 +127,6 @@ Before creating your first notification, ensure you have:
 | Shipping Update | Truck or package |
 | General News | Megaphone or bell |
 
----
-
 ### Step 7: Preview Your Notification
 
 1. Click the **"Preview"** button in the editor
@@ -167,8 +147,6 @@ Before creating your first notification, ensure you have:
    - Make adjustments
    - Preview again
 
----
-
 ### Step 8: Publish Your Notification
 
 1. Once you're satisfied with the preview, click **"Publish"**
@@ -185,9 +163,6 @@ Before creating your first notification, ensure you have:
 3. Click **"Yes, Publish"** to confirm
 
 4. Success message appears: "✅ Notification published successfully!"
-
-
----
 
 ### Step 9: Verify on Your Live Store
 
@@ -206,8 +181,6 @@ Before creating your first notification, ensure you have:
    - ✅ Icon is appropriate
    - ✅ CTA/link works when clicked
 
----
-
 ## Result
 
 After completing these steps, you will have:
@@ -219,8 +192,6 @@ After completing these steps, you will have:
 ✅ Verified it appears correctly to customers
 
 Your notification is now live and visible to all store visitors!
-
----
 
 ## Example
 
@@ -250,8 +221,6 @@ Schedule: November 27-30, 2026
 - Estimated 800+ conversions
 - Significant traffic boost to sale collection
 
----
-
 ## Troubleshooting
 
 **Problem: Notification doesn't appear on my store**
@@ -267,8 +236,6 @@ Schedule: November 27-30, 2026
 3. Verify app embed is enabled in Theme Customizer
 4. See [System Limitations & Dependencies](System-Limitations-and-Dependencies) for theme issues
 
----
-
 **Problem: Link doesn't work when clicked**
 
 *Possible Causes:*
@@ -283,8 +250,6 @@ Schedule: November 27-30, 2026
 4. Test URL by opening it directly in browser
 5. If linking to product/collection, verify it's published
 
----
-
 **Problem: Icon doesn't match my message**
 
 *Solution:*
@@ -296,8 +261,6 @@ Schedule: November 27-30, 2026
    - News → Megaphone
    - Shipping → Truck
 4. Preview and republish
-
----
 
 ## Related Topics
 

@@ -14,7 +14,7 @@
 - [Visual Customization](Visual-Customization)
 - [Mobile Optimization](Optimizing-for-Mobile-vs-Desktop)
 - [Localization](Localizing-Content)
-- [UAT & Preview](UAT-and-Previewing)
+- [UAT & Preview](UAT-and-Previewing.md)
 - [Managing Notifications](Managing-Active-Notifications)
 
 **Reference**
