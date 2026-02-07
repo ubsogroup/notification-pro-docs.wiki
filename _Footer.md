@@ -21,9 +21,11 @@
 - [Configuration Guide](Configuration-Reference-Guide)
 - [System Limitations](System-Limitations-and-Dependencies)
 
----
-
 **Resources**
 - [API Docs](https://app.swaggerhub.com/apis/universitydestrasbou/notification-pro-api/1.0.0)
 - [Video Tutorial](Video-Tutorials)
 - [Analysis Report](Analysis-Report)
+
+---
+
+Support: service@ubsogroup.com
