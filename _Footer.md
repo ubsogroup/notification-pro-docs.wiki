@@ -10,8 +10,8 @@
 **Tasks**
 - [Installing](Installing-Notification-PRO)
 - [First Notification](Creating%20Your%20First%20Notification%20Banner.md)
-- [Interactive CTAs](Adding-Interactive-CTAs)
 - [Visual Customization](Visual-Customization)
+- [Interactive CTAs](Adding-Interactive-CTAs)
 - [Mobile Optimization](Optimizing-for-Mobile-vs-Desktop)
 - [Localization](Localizing-Content)
 - [UAT & Preview](UAT-and-Previewing.md)
