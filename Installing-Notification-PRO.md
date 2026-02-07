@@ -163,26 +163,8 @@ You can now proceed to create your first notification banner!
 
 ---
 
-## Example
+## Where to Go Next
 
-**Successful Installation Checklist:**
-
-```
-Installation Complete!
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-[✓] App installed from Shopify App Store
-[✓] Permissions granted
-[✓] Theme compatibility verified
-[✓] App embed enabled
-[✓] Dashboard accessible from Shopify Admin
-
-Next Steps:
-1. Create your first notification
-2. Customize notification appearance
-3. Publish and go live!
-```
-
-**Where to Go Next:**
 - Ready to create? → [[Creating Your First Notification Banner]]
 - Want to understand the system? → [[System Architecture and Data Flow]]
 
@@ -240,5 +222,5 @@ Next Steps:
 ## Related Topics
 
 - [[Creating Your First Notification Banner]] - Quick start guide after installation
-- [[System Limitations & Dependencies]] - Theme compatibility details
+- [[System Limitations and Dependencies]] - Theme compatibility details
 - [[Configuration Reference Guide]] - Complete settings overview
