@@ -217,7 +217,7 @@ Next Steps:
 *Cause:* You're using a legacy theme or heavily customized theme.
 
 *Solution:*
-1. Check [[System Limitations & Dependencies](https://claude.ai/chat/System-Limitations-and-Dependencies#theme-compatibility)](System-Limitations-and-Dependencies#theme-compatibility) for your theme
+1. Check [[System Limitations and Dependencies]] for your theme
 2. Contact Notification PRO support for manual integration assistance
 3. Or consider upgrading to an Online Store 2.0 theme
 
@@ -239,6 +239,6 @@ Next Steps:
 
 ## Related Topics
 
-- [[Creating Your First Notification Banner](https://claude.ai/chat/Creating-Your-First-Notification-Banner)](Creating-Your-First-Notification-Banner) - Quick start guide after installation
-- [[System Limitations & Dependencies](https://claude.ai/chat/System-Limitations-and-Dependencies)](System-Limitations-and-Dependencies) - Theme compatibility details
-- [[Configuration Reference Guide](https://claude.ai/chat/Configuration-Reference-Guide)](Configuration-Reference-Guide) - Complete settings overview
+- [[Creating Your First Notification Banner]] - Quick start guide after installation
+- [[System Limitations & Dependencies]] - Theme compatibility details
+- [[Configuration Reference Guide]] - Complete settings overview
