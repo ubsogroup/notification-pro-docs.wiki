@@ -64,8 +64,9 @@ Customers see the final notification banner.
         │ - Exposes API endpoints              │
         └──────────────┬──────────────┬────────┘
                        │              │
-  Injects banner       │              │ Provides preview
-  into theme Liquid    │              ▼
+                       │              │ Provides preview
+     Injects banner    │              │ 
+     into theme Liquid │              ▼
                        │      Shopify Theme Editor
                        │    (Customize → Preview UI)
                        │
