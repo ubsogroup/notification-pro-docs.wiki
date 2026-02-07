@@ -24,8 +24,6 @@ This task shows you how to add interactive Call-to-Action (CTA) buttons to your 
 3. Scroll to the "Call-to-Action Buttons" section
 4. Click "Add CTA" button
 
-![Screenshot: CTA section in editor]
-
 ### Step 2: Configure First CTA Button
 
 1. **Button Text:** Enter action text (e.g., "Shop Now", "Learn More")
@@ -42,8 +40,6 @@ This task shows you how to add interactive Call-to-Action (CTA) buttons to your 
 
 4. **Open in New Tab:** Check if external link
 
-![Screenshot: CTA configuration form]
-
 ### Step 3: Add Additional CTAs (Optional)
 
 1. Click "Add Another CTA" (max 3 CTAs per notification)
@@ -52,8 +48,6 @@ This task shows you how to add interactive Call-to-Action (CTA) buttons to your 
    - CTA 1: "Shop Collection" → Collection page
    - CTA 2: "Read More" → Blog post
    - CTA 3: "Watch Video" → YouTube link
-
-![Screenshot: Multiple CTAs configured]
 
 ### Step 4: Style CTA Buttons
 

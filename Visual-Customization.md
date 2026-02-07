@@ -41,8 +41,6 @@ This task guides you through customizing the visual appearance of your notificat
 2. Use your brand's primary color
 3. Preview on both light and dark backgrounds
 
-![Screenshot: Color customization panel]
-
 ### Step 3: Configure Fonts
 
 1. **Font Family:**
@@ -57,8 +55,6 @@ This task guides you through customizing the visual appearance of your notificat
 3. **Font Weight:**
    - Title: Bold (600-700)
    - Message: Regular (400) or Medium (500)
-
-![Screenshot: Font settings]
 
 ### Step 4: Adjust Positioning
 

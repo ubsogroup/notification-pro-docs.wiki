@@ -37,8 +37,6 @@ This task explains how to optimize notification display for different devices. Y
 - More padding (20px)
 - Hover effects enabled
 
-![Screenshot: Desktop configuration]
-
 ### Step 3: Configure Mobile Settings
 
 **Display Rules:**
@@ -53,8 +51,6 @@ This task explains how to optimize notification display for different devices. Y
 - Reduced padding (12px)
 - Touch-friendly buttons (minimum 44x44px)
 - Faster animations (200ms vs 300ms)
-
-![Screenshot: Mobile configuration]
 
 ### Step 4: Configure Tablet Settings
 
@@ -87,8 +83,6 @@ This task explains how to optimize notification display for different devices. Y
    - iPhone 12 (390px)
    - iPad (768px)
    - Desktop (1920px)
-
-![Screenshot: DevTools responsive testing]
 
 ### Step 6: Optimize Touch Interactions
 

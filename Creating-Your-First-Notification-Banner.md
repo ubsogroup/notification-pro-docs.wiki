@@ -12,15 +12,6 @@ This task walks you through creating and publishing your first notification bann
 
 ---
 
-## Video Tutorial
-*Click to watch on Youtube*
-
-[![如何安装通知小部件](https://img.youtube.com/vi/KvVDLxzEsJ0/0.jpg)](https://www.youtube.com/watch?v=KvVDLxzEsJ0)
-
-
-
----
-
 ## Prerequisites
 
 Before creating your first notification, ensure you have:
@@ -44,8 +35,6 @@ Before creating your first notification, ensure you have:
 
 4. The Notification PRO dashboard will open, showing your notifications list (currently empty)
 
-![Screenshot: Empty Notification PRO dashboard]
-
 ---
 
 ### Step 2: Start Creating a New Notification
@@ -55,8 +44,6 @@ Before creating your first notification, ensure you have:
    - May be labeled "New Notification" or "+ Create"
 
 2. The notification editor will open with a blank form
-
-![Screenshot: Create New Notification button]
 
 ---
 
@@ -77,8 +64,6 @@ Before creating your first notification, ensure you have:
 
 3. **Tip:** Use emojis sparingly to add visual interest (1-2 per title maximum)
 
-![Screenshot: Title field filled with "Summer Sale: Up to 40% Off"]
-
 ---
 
 ### Step 4: Write Notification Message
@@ -98,8 +83,6 @@ Before creating your first notification, ensure you have:
    - Create urgency when appropriate ("Limited Time", "Ends Tonight")
    - Be specific about the offer ("40% off" not "big discount")
    - Keep it mobile-friendly (under 150 characters)
-
-![Screenshot: Message field with example text]
 
 ---
 
@@ -130,8 +113,6 @@ Before creating your first notification, ensure you have:
 
 3. **Optional:** Check **"Open in new tab"** if linking to external site
 
-![Screenshot: Link URL field with collection URL]
-
 ---
 
 ### Step 6: Choose an Icon
@@ -153,8 +134,6 @@ Before creating your first notification, ensure you have:
 4. Click on an icon to select it
 
 5. Click **"Confirm"** or **"Apply"**
-
-![Screenshot: Icon picker modal showing various icon categories]
 
 **Icon Selection Guide:**
 
@@ -188,8 +167,6 @@ Before creating your first notification, ensure you have:
    - Make adjustments
    - Preview again
 
-![Screenshot: Preview showing desktop and mobile views]
-
 ---
 
 ### Step 8: Publish Your Notification
@@ -209,7 +186,6 @@ Before creating your first notification, ensure you have:
 
 4. Success message appears: "✅ Notification published successfully!"
 
-![Screenshot: Publish confirmation dialog]
 
 ---
 
@@ -229,8 +205,6 @@ Before creating your first notification, ensure you have:
    - ✅ Message is complete
    - ✅ Icon is appropriate
    - ✅ CTA/link works when clicked
-
-![Screenshot: Live notification on storefront]
 
 ---
 
