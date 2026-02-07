@@ -21,10 +21,7 @@ Before installing Notification PRO, ensure you have:
 - **Supported Theme** - Online Store 2.0 theme (or compatible legacy theme)
 - **Internet Browser** - Chrome, Firefox, Safari, or Edge (latest version recommended)
 
-**Note:** You do NOT need:
-- Coding knowledge
-- Developer account
-- Theme customization experience
+**Note:** You do NOT need coding knowledge to set up the APP.
 
 ---
 
