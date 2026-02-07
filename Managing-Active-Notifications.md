@@ -1,9 +1,5 @@
 # Managing Active Notifications
 
-**Topic Type:** Task  
-**Difficulty:** Beginner  
-**Estimated Time:** 10 minutes
-
 ## Summary
 
 This task explains how to manage multiple active notifications in your store. You'll learn to organize, schedule, prioritize, enable/disable, and delete notifications from the dashboard.

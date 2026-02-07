@@ -8,18 +8,18 @@
 - [System Architecture](System-Architecture-and-Data-Flow)
 
 **Tasks**
-- [Installing](Installing-Notification-PRO)
-- [First Notification](Creating%20Your%20First%20Notification%20Banner.md)
+- [[Installing-Notification-PRO]]
+- [[Creating Your First Notification Banner]]
 - [Visual Customization](Visual-Customization)
 - [Interactive CTAs](Adding-Interactive-CTAs)
 - [Mobile Optimization](Optimizing-for-Mobile-vs-Desktop)
 - [Localization](Localizing-Content)
-- [UAT & Preview](UAT-and-Previewing.md)
-- [Managing Notifications](Managing-Active-Notifications)
+- [[UAT-and-Previewing]]
+- [[Managing-Active-Notifications]]
 
 **Reference**
-- [Configuration Guide](Configuration%20Reference%20Guide.md)
-- [System Limitations](System%20Limitations%20and%20Dependencies.md)
+- [[Configuration Reference Guide]]
+- [[System Limitations and Dependencies]]
 
 **Resources**
 - [API Docs](https://app.swaggerhub.com/apis/universitydestrasbou/notification-pro-api/1.0.0)
