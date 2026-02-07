@@ -14,8 +14,9 @@
 - [Interactive CTAs](Adding-Interactive-CTAs)
 - [Mobile Optimization](Optimizing-for-Mobile-vs-Desktop)
 - [Localization](Localizing-Content)
-- [[UAT-and-Previewing]]
-- [[Managing-Active-Notifications]]
+- [Optimizing for Mobile vs Desktop](Optimizing-for-Mobile-vs-Desktop)
+- [UAT and Previewing](UAT-and-Previewing)
+- [Managing Active Notifications](Managing-Active-Notifications)
 
 **Reference**
 - [[Configuration Reference Guide]]
