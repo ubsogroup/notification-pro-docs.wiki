@@ -4,7 +4,7 @@
 - [Home](Home)
 
 **Concepts**
-- [What is the System?](What-is-the-Storefront-Notification-System)
+- [What is the System?](What%20Is%20Notification%20Pro.md)
 - [System Architecture](System-Architecture-and-Data-Flow)
 
 **Tasks**

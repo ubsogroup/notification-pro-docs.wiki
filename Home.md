@@ -7,11 +7,11 @@ Drive more sales with customizable storefront notifications. This documentation 
 New to Notification PRO? Set it up in under 10 minutes:
 
 1. [Install the app](Installing-Notification-PRO) - Add Notification PRO to your Shopify store 🎬
-2. [[Creating Your First Notification Banner]]- Launch your first campaign  🎬
-3. [Customize the design](Visual-Customization)*- Match your brand design
+2. [[Creating Your First Notification Banner]] - Launch your first campaign  🎬
+3. [Customize the design](Visual-Customization) - Match your brand design
 
 ## Understanding the System
-- [What is the Notification Pro?](What-is-the-Storefront-Notification-System) - Overview and common use cases
+- [What is the Notification Pro?](What%20Is%20Notification%20Pro.md) - Overview and common use cases
 - [System Architecture & Data Flow](System-Architecture-and-Data-Flow) - How notifications work under the hood
 ## Guides
 ### Configuration

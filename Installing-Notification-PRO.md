@@ -38,7 +38,8 @@ Before installing Notification PRO, ensure you have:
    - Look for the app icon (notification bell design)
    - Verify developer: **UBSO CO., LTD.**
 
-1. Click on the app to open its listing page
+3. Click on the app to open its listing page
+
    *Alternative:* Navigate directly to https://apps.shopify.com/notification-app-1
    ![Notification PRO store front](https://github.com/ubsogroup/notification-pro-docs/blob/main/images/Shopify%20Storefront.png?raw=true)
 
