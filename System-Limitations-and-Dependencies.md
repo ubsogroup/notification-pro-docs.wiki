@@ -6,6 +6,28 @@
 
 This reference documents technical limitations, theme compatibility requirements, known behaviors, and system constraints for Notification PRO. Consult this guide before implementation or when troubleshooting issues.
 
+
+
+## Technical Constraints
+
+### File Size Limits
+
+| Resource | Limit | Notes |
+|----------|-------|-------|
+| Notification title | 100 characters | Hard limit |
+| Notification message | 500 characters | Hard limit |
+| Icon image (custom) | 50 KB | Pro plan only |
+| Total notifications | 3 (Free), Unlimited (Pro) | Active notifications |
+
+### Performance Limits
+
+| Metric | Constraint | Impact |
+|--------|------------|--------|
+| Page load overhead | ~50ms | Async loading |
+| Script size | ~15 KB gzipped | Cached 7 days |
+| API response time | <200ms | 95th percentile |
+| Animation duration | 300ms max | Smooth at 60fps |
+
 ## Theme Compatibility
 
 ### Fully Supported Themes
@@ -47,27 +69,6 @@ This reference documents technical limitations, theme compatibility requirements
 - Headless commerce (use API instead)
 
 **Workaround:** Contact support for custom integration assistance.
-
-## Technical Constraints
-
-### File Size Limits
-
-| Resource | Limit | Notes |
-|----------|-------|-------|
-| Notification title | 100 characters | Hard limit |
-| Notification message | 500 characters | Hard limit |
-| Icon image (custom) | 50 KB | Pro plan only |
-| Total notifications | 3 (Free), Unlimited (Pro) | Active notifications |
-
-### Performance Limits
-
-| Metric | Constraint | Impact |
-|--------|------------|--------|
-| Page load overhead | ~50ms | Async loading |
-| Script size | ~15 KB gzipped | Cached 7 days |
-| API response time | <200ms | 95th percentile |
-| Animation duration | 300ms max | Smooth at 60fps |
-
 ### Display Constraints
 
 **Simultaneous Notifications:**
