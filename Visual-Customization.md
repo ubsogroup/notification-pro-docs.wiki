@@ -26,50 +26,27 @@ This task guides you through customizing the visual appearance of your notificat
 2. Font weight
 3. Font color
 4. Top and bottom paddings
-![[Pasted image 20260207232044.png]]
+![[title.png]](https://github.com/ubsogroup/notification-pro-docs/blob/main/images/title.png?raw=true)
 
-**Text Colors:**
-1. Title color: Set primary text color
-2. Message color: Set body text color
-3. Ensure contrast ratio meets accessibility standards (4.5:1 minimum)
-![[Pasted image 20260207232101.png]]
+**Notification Card Header and Body**: Both parts can customize seperatly
+1. Font size
+2. Font weight
+3. Text color
+4. Text hover color: The color the text changes to when someone moves their mouse over it
+5. Top and bottom paddings
+6. Text alignment
+![Preview card body](https://github.com/ubsogroup/notification-pro-docs/blob/main/images/body.png?raw=true)
+*All setting can be previewed on the right side in real time*
 
-**Accent Color:**
-1. Set color for icon, CTA buttons, red dot
-2. Use your brand's primary color
-3. Preview on both light and dark backgrounds
+**Icons:**
+1. Icon color
+2. Icon hover color
+3. Icon size
+4. Badge color
+![Preview Icon](https://github.com/ubsogroup/notification-pro-docs/blob/main/images/icon.png?raw=true)
+*All setting can be previewed on the bottom side in real time*
 
-### Step 3: Configure Fonts
-
-1. **Font Family:**
-   - Select from available fonts
-   - Or enter custom font name if loaded in theme
-
-2. **Font Sizes:**
-   - Title: 16-24px recommended
-   - Message: 14-16px recommended
-   - Adjust for mobile (auto-scaling available)
-
-3. **Font Weight:**
-   - Title: Bold (600-700)
-   - Message: Regular (400) or Medium (500)
-
-### Step 4: Adjust Positioning
-
-**Icon Position:**
-- Header Left
-- Header Center  
-- Header Right (default)
-
-**Dropdown Alignment:**
-- Left-aligned
-- Center-aligned
-- Right-aligned (follows icon position)
-
-**Vertical Offset:**
-- Adjust distance from top of page (0-50px)
-
-### Step 5: Advanced CSS (Pro Plan)
+### Step 3: Advanced CSS (Pro Plan)
 
 For advanced users:
 
@@ -85,18 +62,9 @@ For advanced users:
      font-family: 'Your Custom Font', sans-serif;
    }
    ```
-3. Test thoroughly across browsers
+1. Test thoroughly across browsers
 
-### Step 6: Mobile-Specific Styling
-
-1. Switch to "Mobile View" in editor
-2. Adjust mobile-only settings:
-   - Smaller font sizes
-   - Adjusted padding
-   - Touch-friendly button sizes (minimum 44x44px)
-3. Preview on actual mobile device
-
-### Step 7: Save and Apply
+### Step 4: Save and Apply
 
 1. Click "Save Styles"
 2. Apply to:
@@ -111,24 +79,26 @@ After customization:
 ✅ Notification matches brand colors  
 ✅ Fonts consistent with store theme  
 ✅ Positioning optimized for header layout  
-✅ Mobile-responsive styling applied  
-✅ Professional, cohesive appearance
-
 ## Example
 
 **Before Customization:**
-- Default blue colors
-- Generic sans-serif font
-- Standard positioning
+![before customization](https://github.com/ubsogroup/notification-pro-docs/blob/main/images/before%20customization.png?raw=true)
+- Default black color, so cannot see on the black heading
+- The font size is too big and not fit the theme
+- background is white and doesn't match the style of the page.
 
 **After Customization:**
-- Brand Colors:
-  - Background: #F8F9FA (light gray)
-  - Title: #2C3E50 (dark blue)
-  - Accent: #E74C3C (brand red)
-- Custom Font: "Montserrat" (brand font)
-- Position: Header right, 10px offset
-- Mobile: Reduced padding, 14px fonts
+![after customization](https://github.com/ubsogroup/notification-pro-docs/blob/main/images/after%20customization.png?raw=true)
+- Notification header
+	- Change the font color
+	- Change the font size
+- Notification text
+	- Change the padding
+	- Change the text color
+- Icon 
+	- Change the style from "File" to "Bell"
+	- Change the default color from black to white
+	- Change the hover color from black to blue
 
 Result: Notification seamlessly integrates with store design, customers perceive it as native to the site.
 
