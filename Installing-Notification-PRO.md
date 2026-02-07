@@ -10,6 +10,9 @@
 
 This task guides you through installing Notification PRO from the Shopify App Store to your Shopify store. By completing these steps, you will have the app installed and ready to create your first notification.
 
+Watch this less than 2 minutes video on Youtube [Step 1: Installation](https://youtu.be/7gDTbF4P9y8)
+![alt](https://img.youtube.com/vi/7gDTbF4P9y8/0.jpg)
+
 ---
 
 ## Prerequisites
