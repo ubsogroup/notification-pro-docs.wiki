@@ -94,7 +94,6 @@ Before installing, review the app information:
 
 5. Wait for the installation process (usually 10-30 seconds)
 
-![Screenshot: Permission request screen]
 
 ---
 
@@ -113,7 +112,6 @@ Before installing, review the app information:
    - Click **"Start with Free"** to use the free tier
    - Or click **"Upgrade to Pro"** to unlock all features
 
-![Screenshot: Welcome screen and plan selection]
 
 ---
 
@@ -133,7 +131,6 @@ If you're using a modern Shopify theme (Online Store 2.0):
 
 6. Click **"Save"** in the top-right corner
 
-![Screenshot: Theme customizer showing App embeds section]
 
 **Note:** If you don't see "App embeds," your theme may be a legacy theme. See [[System Limitations & Dependencies](https://claude.ai/chat/System-Limitations-and-Dependencies#theme-compatibility)](System-Limitations-and-Dependencies#theme-compatibility) for manual integration steps.
 
@@ -149,7 +146,6 @@ If you're using a modern Shopify theme (Online Store 2.0):
 
 4. Click on **"Notification PRO"** to open the app dashboard
 
-![Screenshot: Installed apps list showing Notification PRO]
 
 ---
 
@@ -187,8 +183,8 @@ Next Steps:
 ```
 
 **Where to Go Next:**
-- Ready to create? → [[Creating Your First Notification Banner](https://claude.ai/chat/Creating-Your-First-Notification-Banner)](Creating-Your-First-Notification-Banner)
-- Want to understand the system? → [[System Architecture & Data Flow](https://claude.ai/chat/System-Architecture-and-Data-Flow)](System-Architecture-and-Data-Flow)
+- Ready to create? → [[Creating Your First Notification Banner]]
+- Want to understand the system? → [[System Architecture and Data Flow]]
 
 ---
 
