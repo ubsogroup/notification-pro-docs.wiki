@@ -24,13 +24,8 @@ Before installing Notification PRO, ensure you have:
 ### Step 1: Access the Shopify App Store
 
 1. Log in to your Shopify Admin at `https://admin.shopify.com/store/YOUR-STORE-NAME`
-
 2. In the left sidebar, click **"Apps"**
-
 3. Click the **"Visit Shopify App Store"** button (usually at the top-right)
-
-   *Alternative:* Navigate directly to [https://apps.shopify.com/](https://apps.shopify.com)
-
 
 ### Step 2: Find Notification PRO
 
@@ -39,31 +34,16 @@ Before installing Notification PRO, ensure you have:
 2. Press **Enter** or click the search icon
 
 3. Locate **"Notification PRO"** in the search results
+   ![Notification PRO app listing page](https://github.com/ubsogroup/notification-pro-docs/raw/main/images/search%20result.png)
    - Look for the app icon (notification bell design)
    - Verify developer: **UBSO CO., LTD.**
 
-4. Click on the app to open its listing page
+1. Click on the app to open its listing page
+   *Alternative:* Navigate directly to https://apps.shopify.com/notification-app-1
+   ![Notification PRO store front](https://github.com/ubsogroup/notification-pro-docs/blob/main/images/Shopify%20Storefront.png?raw=true)
 
-![Notification PRO app listing page](https://github.com/ubsogroup/notification-pro-docs/blob/main/images/search%20result.png)
 
-### Step 3: Review App Details
-
-Before installing, review the app information:
-
-1. **Check the pricing:**
-   - Free plan: 3 notifications, basic features, includes watermark
-   - Pro plan: $9.99/month, unlimited notifications, no watermark
-
-2. **Read app permissions:** The app will request access to:
-   - Read and modify online store content (to display notifications)
-   - View products and collections (for linking notifications)
-   - Access analytics data (for notification performance tracking)
-
-3. **Review customer ratings and reviews** to understand other merchants' experiences
-
-![Notification PRO app listing page](https://github.com/ubsogroup/notification-pro-docs/blob/main/images/Shopify%20Storefront.png)
-
-### Step 4: Install the App
+### Step 3: Install the App
 
 1. Click the **"Install app"** or **"Add app"** button (green button, top-right of listing)
 
@@ -82,22 +62,7 @@ Before installing, review the app information:
 
 5. Wait for the installation process (usually 10-30 seconds)
 
-### Step 5: Complete Initial Setup
-
-1. After installation, you'll be automatically redirected to the Notification PRO welcome screen
-
-2. You may see a brief tutorial or welcome wizard:
-   - Click **"Get Started"** or **"Skip Tutorial"** (you can always return to docs later)
-
-3. The app will check your theme compatibility:
-   - ✅ If compatible: "Your theme is compatible! Ready to create notifications."
-   - ⚠️ If legacy theme: "Manual integration may be required. Contact support."
-
-4. Choose your plan (or start with Free plan):
-   - Click **"Start with Free"** to use the free tier
-   - Or click **"Upgrade to Pro"** to unlock all features
-
-### Step 6: Enable App Embed (For Online Store 2.0 Themes)
+### Step 4: Enable App Embed (For Online Store 2.0 Themes)
 
 If you're using a modern Shopify theme (Online Store 2.0):
 
@@ -114,9 +79,9 @@ If you're using a modern Shopify theme (Online Store 2.0):
 6. Click **"Save"** in the top-right corner
 
 
-**Note:** If you don't see "App embeds," your theme may be a legacy theme. See [[System Limitations & Dependencies](System%20Limitations%20and%20Dependencies.md#theme-compatibility) for manual integration steps.
+**Note:** If you don't see "App embeds," your theme may be a legacy theme. See [[System Limitations and Dependencies]]for manual integration steps.
 
-### Step 7: Access the App from Shopify Admin
+### Step 5: Access the App from Shopify Admin
 
 1. Return to your Shopify Admin dashboard
 
@@ -142,7 +107,7 @@ You can now proceed to create your first notification banner!
 ## Where to Go Next
 
 - Ready to create? → [[Creating Your First Notification Banner]]
-- Want to understand the system? → [[System Architecture and Data Flow]]
+- Want to understand the system? → [System Architecture & Data Flow](System-Architecture-and-Data-Flow)
 
 ## Troubleshooting
 
