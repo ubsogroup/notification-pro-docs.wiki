@@ -40,7 +40,6 @@ Before installing Notification PRO, ensure you have:
 
    *Alternative:* Navigate directly to [https://apps.shopify.com/](https://apps.shopify.com)
 
-![Screenshot: Shopify Admin with Apps section highlighted]
 
 ---
 
@@ -56,7 +55,7 @@ Before installing Notification PRO, ensure you have:
 
 4. Click on the app to open its listing page
 
-![Notification PRO app listing page](https://github.com/ubsogroup/notification-pro-docs/blob/main/images/Shopify%20Storefront.png)
+![Notification PRO app listing page](https://github.com/ubsogroup/notification-pro-docs/blob/main/images/search%20result.png)
 
 ---
 
