@@ -15,8 +15,8 @@ New to Notification PRO? Set it up in under 10 minutes:
 - **[System Architecture & Data Flow](System-Architecture-and-Data-Flow)** - How notifications work under the hood
 ## Guides
 ### Configuration
-- [Installing Notification PRO](Installing-Notification-PRO)
-- [Creating Your First Notification Banner](Creating-Your-First-Notification-Banner) 🎬
+- [Installing Notification PRO](Installing-Notification-PRO)🎬
+- [Creating Your First Notification Banner](Creating-Your-First-Notification-Banner) 
 - [Adding Interactive CTAs](Adding-Interactive-CTAs)
 - [Visual Customization](Visual-Customization)
 - [Localizing Content](Localizing-Content) 

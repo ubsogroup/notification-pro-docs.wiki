@@ -79,47 +79,6 @@ Not compatible with:
 - Extremely old themes (pre-2018)
 - Custom checkout pages (Shopify restriction)
 
-### Data Flow: Configuration to Display
-
-**Step 1: Merchant Configuration**
-1. Merchant opens Notification PRO in Shopify Admin
-2. Creates new notification (title, message, icon, styling)
-3. Clicks "Publish"
-
-**Step 2: Data Storage**
-4. Configuration sent to Backend API via HTTPS POST request
-5. Validated against schema (required fields, data types)
-6. Stored in database with unique notification ID
-7. Cached in Redis for fast retrieval (TTL: 5 minutes)
-
-**Step 3: Frontend Loading**
-8. Customer visits store
-9. Theme loads, executes notification loader script
-10. Script makes API call: `GET /api/notifications?shop=store.myshopify.com`
-11. Backend returns active notifications (JSON format)
-12. Response cached in browser localStorage (for returning visitors)
-
-**Step 4: Rendering**
-13. JavaScript renders notification icon in header
-14. Adds red dot indicator if notification is unread
-15. Attaches click event listener
-
-**Step 5: Customer Interaction**
-16. Customer clicks notification icon
-17. Dropdown animates open (CSS transition)
-18. Full notification content displayed
-
-**Step 6: Analytics Tracking**
-19. Impression logged when notification appears (once per session)
-20. Click logged when customer interacts
-21. Destination click logged if CTA is clicked
-22. Data sent asynchronously to analytics endpoint
-
-**Step 7: Analytics Aggregation**
-23. Events processed in batch (every 15 minutes)
-24. Metrics calculated: impressions, clicks, CTR, unique visitors
-25. Dashboard updated with new data
-
 ### Performance Considerations
 
 **Page Load Impact**
@@ -189,12 +148,6 @@ Not compatible with:
 - Notifications marked as "read" persist per browser session
 - Clearing cookies resets read status
 - Incognito mode always shows as unread
-
-**Multiple Notifications**
-- Maximum 3 active simultaneously (Free plan)
-- Unlimited active (Pro plan)
-- Display priority based on creation date (newest first)
-- Or manual priority ordering (Pro plan feature)
 
 **Theme Conflicts**
 - May conflict with other header-modifying apps

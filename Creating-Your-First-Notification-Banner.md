@@ -1,13 +1,10 @@
 # Creating Your First Notification Banner
 
-**Topic Type:** Task  
-**Difficulty:** Beginner  
-**Estimated Time:** 10 minutes
-
 ## Summary
 
 This task walks you through creating and publishing your first notification banner in Notification PRO. By the end of this guide, you will have a live notification appearing in your store's header that promotes a product, sale, or announcement of your choice.
 
+Watch this 30 seconds guide to setup your first banner on Youtube [Creating Your First Notification](https://youtu.be/KVM8oLV5mp0)
 ## Prerequisites
 
 Before creating your first notification, ensure you have:
