@@ -1,62 +1,86 @@
-# What is the Storefront Notification System?
-
-**Topic Type:** Concept  
-
----
+# What is Notification Pro?
 
 ## Summary
 
-The Storefront Notification System is a customizable header notification feature in Notification PRO that allows Shopify merchants to display important announcements, promotions, and updates to customers visiting their store. Unlike intrusive popups or banner ads, it uses a subtle notification icon with a red dot indicator in the store header that opens an elegant dropdown when clicked, providing a non-disruptive way to communicate with customers.
-
+The Storefront Notification System is a customizable header notification feature in Notification PRO that allows Shopify merchants to display important announcements, promotions, and updates to customers visiting their store. 
+For users that are not familiar with Shopify, can start from:
+- What Shopify is
+- How your Notification PRO app works inside Shopify
+- How Notification PRO Behaves Inside Shopify
+Then we will discuss the benefits of Notification Pro and comparison between other marketing tools.
 ---
+## ✔ What is Shopify?
+**Shopify is a cloud-based platform that allows merchants to create and manage their online stores.**  
+It provides:
+- A web-based **Admin dashboard** (for merchants)
+- A **Storefront** (what customers see)
+- A **Theme system** (templates written in Liquid)
+- A marketplace of **Apps** that extend store functionality
+This assignment covers documentation for **Notification PRO**, a Shopify App.
+## ✔ What is a Shopify App?
+A Shopify App works like a **plugin**.  
+Merchants install apps to add extra features to their store.
 
-## Detailed Overview
+Your app, **Notification PRO**, adds:
+- **Custom notification banners**
+- **Visual alerts** at the top of the storefront
+- **Configurable text, colors, buttons**
+## ✔ How Notification PRO Behaves Inside Shopify
 
-### What is a Storefront Notification?
+Notification PRO is not a standalone software.  
+It works **inside the Shopify ecosystem**.  
+This means:
+### 1. In **Shopify Admin**
 
-A storefront notification is a clickable UI element that appears in your Shopify store's header, consisting of:
+![Shopify admin](https://cdn.shopify.com/s/files/1/0249/6376/files/ShopifyAlerts.gif?v=1748194811)
 
-1. **Notification Icon** - A customizable icon (from 100+ options) that represents the type of message
-2. **Red Dot Indicator** - A subtle visual cue showing there's an unread notification
-3. **Dropdown Content** - The full notification message that appears when customers click the icon
-4. **Call-to-Action (CTA)** - Optional buttons or links directing customers to specific pages
+Merchants configure:
+- Notification text
+- Display rules
+- Colors / fonts
+- Scheduling
+- Localization
+### 2. In **Theme Editor (Customize)**
+![theme editor](https://cdn.shopify.com/shopifycloud/help-center/manual/themes/theme-editor/double-sidebar.gif)
+Merchants preview the banner on their storefront.  
+The app exposes blocks (components) that are inserted into the store’s theme.
+### 3. In **Storefront**
+Customers see the final notification banner.
 
-### Key Features
+### 4. How Everything Fits Together 
 
-**Non-Intrusive Design**
-- Appears as a small icon in the header, not blocking content
-- Customer controls when to view the notification
-- No auto-play sounds or forced interactions
-- Respects user browsing experience
+```pqsql
+             ┌───────────────────────────┐
+             │       Shopify Admin       │
+             │  (Merchant configuration) │
+             └──────────────┬────────────┘
+                            │
+                            │ App settings saved
+                            ▼
+        ┌──────────────────────────────────────┐
+        │          Notification PRO App        │
+        │ - Creates notification configuration │
+        │ - Provides UI to edit banner design  │
+        │ - Exposes API endpoints              │
+        └──────────────┬──────────────┬────────┘
+                       │              │
+  Injects banner       │              │ Provides preview
+  into theme Liquid    │              ▼
+                       │      Shopify Theme Editor
+                       │    (Customize → Preview UI)
+                       │
+                       ▼
+           ┌──────────────────────────────┐
+           │        Storefront            │
+           │ (What customers actually see)│
+           │  → Banner displayed here     │
+           └──────────────────────────────┘
 
-**Highly Customizable**
-- Choose from 100+ icons (Pro plan) or 3 basic icons (Free plan)
-- Customize colors, fonts, and positioning
-- Match your store's branding perfectly
-- Support for emojis in text
+```
 
-**Multi-Purpose Usage**
-- Product launch announcements
-- Flash sales and time-limited promotions
-- Blog post highlights
-- Shipping and policy updates
-- Seasonal campaigns
-- Store hours and special notices
 
-**Analytics-Enabled**
-- Track impressions (how many times shown)
-- Monitor clicks (customer engagement)
-- Calculate click-through rates (CTR)
-- View daily performance breakdowns
-- Export data for reporting
 
-**Mobile-Responsive**
-- Automatically adapts to different screen sizes
-- Touch-friendly interaction on mobile devices
-- Optimized for tablets, phones, and desktops
-- Manual override options for advanced control
-
-### How It Compares to Alternatives
+## How It Compares to Alternatives
 
 | Method | Visibility | Intrusiveness | User Control | Analytics |
 |--------|-----------|---------------|--------------|-----------|
@@ -65,59 +89,11 @@ A storefront notification is a clickable UI element that appears in your Shopify
 | Banner Ad | High | Medium | None | Limited |
 | Email | Medium | Low | Full | Yes |
 | Social Media | Low | Low | Full | Limited |
-
-### Business Benefits
-
-**For Small Businesses:**
+## Business Benefits
 - Affordable marketing tool (Free plan available)
 - Quick to set up (no coding required)
 - Professional appearance
 - Measurable results
-
-**For E-commerce Managers:**
-- Coordinate with multi-channel campaigns
-- Schedule notifications in advance
-- A/B test different messages
-- Generate performance reports for stakeholders
-
-**For Developers:**
-- API integration available
-- Programmatic notification management
-- Theme-agnostic implementation
-- Customizable through CSS
-
----
-
-## Example
-
-### Example Use Case: Flash Sale Announcement
-
-**Scenario:**  
-An online clothing store wants to promote a 48-hour flash sale offering 30% off all winter coats.
-
-**Notification Setup:**
-- **Icon:** Tag or percent symbol (indicates discount)
-- **Title:** "⚡ Flash Sale: 30% Off Winter Coats!"
-- **Message:** "Don't miss out! Our coziest coats are 30% off for the next 48 hours. Shop now before they're gone!"
-- **CTA Button:** "Shop Winter Coats" → Links to winter coat collection
-- **Schedule:** Start Friday 9 AM, End Sunday 9 AM
-- **Styling:** Red accent color to create urgency
-
-**Customer Experience:**
-1. Customer lands on store homepage
-2. Notices red dot on notification icon in header
-3. Clicks icon out of curiosity
-4. Sees flash sale details in dropdown
-5. Clicks "Shop Winter Coats" button
-6. Redirected to sale collection
-
-**Results:**
-- 15,420 impressions over 48 hours
-- 1,847 clicks (12% CTR)
-- Estimated 200+ conversions attributed to notification
-- ROI: Significantly positive compared to paid ads
-
-This example demonstrates how a well-designed notification can drive traffic to specific products during time-sensitive promotions without annoying customers with intrusive popups.
 
 ---
 
