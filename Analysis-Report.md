@@ -1,35 +1,33 @@
 # Analysis Report: Storefront Notification System Documentation
 
-**Document Type:** Analysis  
-
----
-
 ## 1. Target Audience
 
-### Primary Users: Shopify Store Owners and Administrators
-
-**Small to Medium Business Owners**
+Shopify Store Owners
 - Solo entrepreneurs or small teams managing Shopify stores
-- Technical Level: Beginner
 - Goals: Increase sales through promotions, communicate updates efficiently, create professional notifications without design skills
-- Pain Points: Limited time, need intuitive solutions, budget-conscious, want measurable ROI
+- Pain Points: Limited time, need intuitive solutions, budget-conscious
 
-**E-commerce Managers**
-- Professional managers at retail companies managing multiple product lines
-- Technical Level: Intermediate  
-- Goals: Execute marketing campaigns, A/B test messages, coordinate multi-channel marketing, generate analytics reports
-- Pain Points: Multi-channel coordination, precise scheduling needs, must demonstrate effectiveness to management
+E-commerce Managers or Shop Operators
+- Professional managers managing multiple product shops
+- Goals: Execute marketing campaigns, A/B test messages
+- Pain Points: Need specific design to fit the store style, must demonstrate effectiveness to management
 
-**Shopify Developers and Technical Integrators**
+Shopify Developers and Technical Integrators
 - Developers building custom Shopify solutions for clients
-- Technical Level: Advanced
-- Goals: API integration, custom configurations, troubleshoot theme compatibility, implement multi-language support
+- Goals: API integration, custom configurations, troubleshoot theme compatibility
 - Pain Points: Need technical documentation, system architecture understanding, theme compatibility, performance optimization
-
----
-
 ## 2. Three Specific Problems with Existing Documentation
+### ### Problem 2: Missing Task-Specific Guides for Traditional Users
 
+**Issue:** There is a setting up guide on the APP dashboard, but no steps by steps guide for users that need to discuss with their team, or for developers/agency which want to use it to introduce the APP to their clients.
+
+**Example:** Currently only have 3 simple steps for user to follow. But inside it doesn't say specifically for example where to click.
+
+![Dashboard](https://github.com/ubsogroup/notification-pro-docs/blob/main/images/Dashboard.png)
+
+**Impact:**
+- Users contact support inbox frequently
+- For new shop owner who are not familiar with Shopify feel discouraged.
 ### Problem 1: Lack of System Architecture Documentation
 
 **Issue:** No technical overview of how notifications integrate with Shopify themes, data flow from configuration to display, or performance implications.
@@ -40,32 +38,6 @@
 - Developers waste 2-3 hours testing integration
 - Advanced users cannot troubleshoot theme conflicts  
 - Support burden increases with architecture questions
-- Low engagement (only 5 reviews since January 2023)
-
----
-
-### Problem 2: Missing Task-Specific Guides for Advanced Features
-
-**Issue:** Documentation mentions "customizable," "multi-language," and "responsive" but provides zero step-by-step guidance for:
-- Creating interactive CTA buttons
-- Configuring multi-language content
-- Optimizing mobile vs. desktop display
-- Previewing and testing notifications
-
-**Example:** No documentation exists for:
-- Maximum CTAs per notification
-- Language detection setup
-- Mobile-specific override options
-- Touch-friendly design testing
-
-**Impact:**
-- E-commerce managers underutilize advanced features (<20% adoption)
-- International merchants cannot implement localization
-- Mobile users (60%+ of traffic) experience poor optimization
-- Reviews mention only "easy to use" - no advanced feature feedback
-
----
-
 ### Problem 3: No Comprehensive Reference Documentation
 
 **Issue:** No technical reference explaining:
@@ -84,11 +56,8 @@
 
 **Impact:**
 - Users spend excessive time experimenting with settings
-- Support tickets increase by ~40%
 - User frustration leads to abandonment
 - Edge cases go unresolved
-
----
 
 ## 3. Proposed Documentation Plan
 
@@ -138,8 +107,6 @@ Two endpoints documented in Swagger:
 - Tables for reference information
 - Consistent formatting across all pages
 
----
-
 ## Expected Outcomes
 
 - **Time to first notification**: Reduced from 20+ minutes to <5 minutes
@@ -147,7 +114,3 @@ Two endpoints documented in Swagger:
 - **Support tickets**: Decreased by 50%
 - **User satisfaction**: App store rating improvement from 5.0 (5 reviews) to maintained 5.0 with 20+ reviews
 - **Developer confidence**: Measurable through API adoption and integration questions
-
----
-
-*This analysis forms the foundation for creating comprehensive, user-centered documentation for the Notification PRO Storefront Notification System.*
