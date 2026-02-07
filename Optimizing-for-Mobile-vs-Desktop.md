@@ -1,9 +1,4 @@
 # Optimizing for Mobile vs. Desktop
-
-**Topic Type:** Task    
-**Difficulty:** Intermediate  
-**Estimated Time:** 20 minutes
-
 ## Summary
 
 This task explains how to optimize notification display for different devices. You'll learn to configure device-specific settings, test responsive behavior, and ensure optimal user experience on mobile, tablet, and desktop.
@@ -13,8 +8,6 @@ This task explains how to optimize notification display for different devices. Y
 - Notification created and published
 - Access to mobile device or browser dev tools
 - Understanding of responsive design concepts
-- Test devices or emulators available
-
 ## Steps
 
 ### Step 1: Access Responsive Settings

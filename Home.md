@@ -19,6 +19,7 @@ New to Notification PRO? Set it up in under 10 minutes:
 - [Creating Your First Notification Banner](Creating%20Your%20First%20Notification%20Banner.md) 🎬
 - [Visual Customization](Visual-Customization)
 - [Adding Interactive CTAs](Adding-Interactive-CTAs)
+- [[Optimizing-for-Mobile-vs-Desktop]]
 - [Localizing Content](Localizing-Content) 
 ### Optimization
 - [Optimizing for Mobile vs. Desktop](Optimizing-for-Mobile-vs-Desktop)
