@@ -102,16 +102,6 @@ Before creating your first notification, ensure you have:
    - **Free Plan:** 3 basic icons
    - **Pro Plan:** 100+ icons organized by category
 
-3. Browse icons by category:
-   - 🛍️ Shopping (bags, carts, tags)
-   - 📢 Announcements (megaphones, bells)
-   - 🎁 Special Offers (gifts, stars, percent signs)
-   - 📅 Events (calendars, clocks)
-   - 🚚 Shipping (trucks, boxes)
-   - 🌟 Seasonal (snowflakes, sun, leaves)
-
-4. Click on an icon to select it
-
 5. Click **"Confirm"** or **"Apply"**
 
 **Icon Selection Guide:**
@@ -146,20 +136,9 @@ Before creating your first notification, ensure you have:
 
 ### Step 8: Publish Your Notification
 
-1. Once you're satisfied with the preview, click **"Publish"**
+1. Once you're satisfied with the preview, change the status to **"Active"**
 
-2. A confirmation dialog will appear:
-   ```
-   Publish Notification?
-   
-   This will make your notification visible to all store visitors.
-   
-   [Cancel]  [Yes, Publish]
-   ```
-
-3. Click **"Yes, Publish"** to confirm
-
-4. Success message appears: "✅ Notification published successfully!"
+2. Click "Save" on top right corner
 
 ### Step 9: Verify on Your Live Store
 
@@ -204,20 +183,6 @@ Style: Red accent color (urgency)
 Schedule: November 27-30, 2026
 ```
 
-**Customer Experience:**
-1. Customer visits store on Black Friday
-2. Sees notification icon with red dot
-3. Clicks icon → Dropdown opens
-4. Reads sale details
-5. Clicks notification → Redirected to Black Friday collection
-6. Shops discounted products
-
-**Results (example metrics):**
-- 45,000 impressions over 4 days
-- 6,750 clicks (15% CTR)
-- Estimated 800+ conversions
-- Significant traffic boost to sale collection
-
 ## Troubleshooting
 
 **Problem: Notification doesn't appear on my store**
@@ -231,7 +196,7 @@ Schedule: November 27-30, 2026
 1. Check notification status shows "Active" in dashboard
 2. Open store in incognito/private browser window
 3. Verify app embed is enabled in Theme Customizer
-4. See [System Limitations & Dependencies](System-Limitations-and-Dependencies) for theme issues
+4. See [System Limitations & Dependencies](System%20Limitations%20and%20Dependencies.md) for theme issues
 
 **Problem: Link doesn't work when clicked**
 

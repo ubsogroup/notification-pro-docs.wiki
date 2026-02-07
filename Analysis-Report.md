@@ -17,18 +17,18 @@ Shopify Developers and Technical Integrators
 - Goals: API integration, custom configurations, troubleshoot theme compatibility
 - Pain Points: Need technical documentation, system architecture understanding, theme compatibility, performance optimization
 ## 2. Three Specific Problems with Existing Documentation
-### ### Problem 2: Missing Task-Specific Guides for Traditional Users
+### ### Problem 1: Missing Task-Specific Guides for Traditional Users
 
 **Issue:** There is a setting up guide on the APP dashboard, but no steps by steps guide for users that need to discuss with their team, or for developers/agency which want to use it to introduce the APP to their clients.
 
 **Example:** Currently only have 3 simple steps for user to follow. But inside it doesn't say specifically for example where to click.
 
-![Dashboard](https://github.com/ubsogroup/notification-pro-docs/blob/main/images/Dashboard.png)
+![Dashboard](https://github.com/ubsogroup/notification-pro-docs/blob/main/images/Dashboard.png?raw=true)
 
 **Impact:**
 - Users contact support inbox frequently
 - For new shop owner who are not familiar with Shopify feel discouraged.
-### Problem 1: Lack of System Architecture Documentation
+### Problem 2: Lack of System Architecture Documentation
 
 **Issue:** No technical overview of how notifications integrate with Shopify themes, data flow from configuration to display, or performance implications.
 
@@ -76,7 +76,7 @@ Shopify Developers and Technical Integrators
 
 #### Task Topics (8)
 
-3. **Installing Notification PRO** - Prerequisites, installation steps, verification
+3. **Installing Notification PRO** - Prerequisites, installation steps, verification (includes video tutorial 🎬)
 4. **Creating Your First Notification Banner** - Basic configuration, preview, publishing (includes video tutorial 🎬)
 5. **Adding Interactive CTAs** - Button configuration, styling, click tracking
 6. **Visual Customization** - Fonts, colors, CSS overrides, brand consistency

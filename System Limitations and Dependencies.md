@@ -1,7 +1,4 @@
 # System Limitations & Dependencies
-
-**Topic Type:** Reference  
-
 ## Summary
 
 This reference documents technical limitations, theme compatibility requirements, known behaviors, and system constraints for Notification PRO. Consult this guide before implementation or when troubleshooting issues.
@@ -138,4 +135,4 @@ read_analytics: Provide performance insights
 
 - [Installing Notification PRO](Installing-Notification-PRO) - Installation requirements
 - [System Architecture & Data Flow](System-Architecture-and-Data-Flow) - Technical details
-- [Configuration Reference Guide](Configuration-Reference-Guide) - All settings documented
+- [Configuration Reference Guide](Configuration%20Reference%20Guide.md) - All settings documented

@@ -1,12 +1,8 @@
 # UAT & Previewing
 
-**Topic Type:** Task   
-**Difficulty:** Intermediate  
-**Estimated Time:** 15 minutes
-
 ## Summary
 
-This task covers User Acceptance Testing (UAT) and previewing notifications before publishing them live. You'll learn to test notifications in a safe environment, identify issues, and ensure quality before customer-facing deployment.
+You'll learn to test notifications in a safe environment, identify issues, and ensure quality before customer-facing deployment.
 
 ## Prerequisites
 
@@ -19,8 +15,9 @@ This task covers User Acceptance Testing (UAT) and previewing notifications befo
 
 ### Step 1: Enable Preview Mode
 
-1. In notification editor, click "Preview Mode"
+1. Next to Online Store, click "Preview Mode"
 2. Notification gets preview URL: `?npro_preview=notif_123`
+   ![preview link](https://github.com/ubsogroup/notification-pro-docs/blob/main/images/preview%20link.png?raw=true)
 3. Share preview link with team (doesn't show to public)
 
 ### Step 2: Desktop Testing
@@ -32,8 +29,6 @@ This task covers User Acceptance Testing (UAT) and previewing notifications befo
    - Dropdown opens on click
    - Content renders correctly
    - CTAs link to correct pages
-   - Animations smooth (if enabled)
-
 ### Step 3: Mobile Testing
 
 1. Open preview link on mobile device
@@ -135,5 +130,5 @@ Day 4: Launch
 
 ## Related Topics
 
-- [Creating Your First Notification Banner](Creating-Your-First-Notification-Banner)
+- [Creating Your First Notification Banner](Creating%20Your%20First%20Notification%20Banner.md)
 - [Managing Active Notifications](Managing-Active-Notifications)

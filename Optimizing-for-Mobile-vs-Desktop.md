@@ -148,4 +148,4 @@ Touch: Instant feedback, no hover
 
 - [Visual Customization](Visual-Customization)
 - [System Architecture & Data Flow](System-Architecture-and-Data-Flow)
-- [Configuration Reference Guide](Configuration-Reference-Guide)
+- [Configuration Reference Guide](Configuration%20Reference%20Guide.md)

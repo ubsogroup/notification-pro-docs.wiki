@@ -104,6 +104,6 @@ Result: Notification seamlessly integrates with store design, customers perceive
 
 ## Related Topics
 
-- [Creating Your First Notification Banner](Creating-Your-First-Notification-Banner)
+- [Creating Your First Notification Banner](Creating%20Your%20First%20Notification%20Banner.md)
 - [Optimizing for Mobile vs. Desktop](Optimizing-for-Mobile-vs-Desktop)
-- [Configuration Reference Guide](Configuration-Reference-Guide)
+- [Configuration Reference Guide](Configuration%20Reference%20Guide.md)

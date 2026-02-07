@@ -122,5 +122,5 @@ Step 4: Launch
 
 ## Related Topics
 
-- [Creating Your First Notification Banner](Creating-Your-First-Notification-Banner)
+- [Creating Your First Notification Banner](Creating%20Your%20First%20Notification%20Banner.md)
 - [Managing Active Notifications](Managing-Active-Notifications)

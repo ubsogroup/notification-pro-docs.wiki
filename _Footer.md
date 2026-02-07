@@ -9,7 +9,7 @@
 
 **Tasks**
 - [Installing](Installing-Notification-PRO)
-- [First Notification](Creating-Your-First-Notification-Banner)
+- [First Notification](Creating%20Your%20First%20Notification%20Banner.md)
 - [Interactive CTAs](Adding-Interactive-CTAs)
 - [Visual Customization](Visual-Customization)
 - [Mobile Optimization](Optimizing-for-Mobile-vs-Desktop)
@@ -18,8 +18,8 @@
 - [Managing Notifications](Managing-Active-Notifications)
 
 **Reference**
-- [Configuration Guide](Configuration-Reference-Guide)
-- [System Limitations](System-Limitations-and-Dependencies)
+- [Configuration Guide](Configuration%20Reference%20Guide.md)
+- [System Limitations](System%20Limitations%20and%20Dependencies.md)
 
 **Resources**
 - [API Docs](https://app.swaggerhub.com/apis/universitydestrasbou/notification-pro-api/1.0.0)

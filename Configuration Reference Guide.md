@@ -120,4 +120,4 @@ This comprehensive reference guide documents all configuration fields, settings,
 ## Related Topics
 
 - [Visual Customization](Visual-Customization) - How to apply these settings
-- [System Limitations & Dependencies](System-Limitations-and-Dependencies) - Technical constraints
+- [System Limitations & Dependencies](System%20Limitations%20and%20Dependencies.md) - Technical constraints

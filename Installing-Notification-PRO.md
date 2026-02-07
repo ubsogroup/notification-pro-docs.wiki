@@ -114,7 +114,7 @@ If you're using a modern Shopify theme (Online Store 2.0):
 6. Click **"Save"** in the top-right corner
 
 
-**Note:** If you don't see "App embeds," your theme may be a legacy theme. See [[System Limitations & Dependencies](https://claude.ai/chat/System-Limitations-and-Dependencies#theme-compatibility)](System-Limitations-and-Dependencies#theme-compatibility) for manual integration steps.
+**Note:** If you don't see "App embeds," your theme may be a legacy theme. See [[System Limitations & Dependencies](System%20Limitations%20and%20Dependencies.md#theme-compatibility) for manual integration steps.
 
 ### Step 7: Access the App from Shopify Admin
 

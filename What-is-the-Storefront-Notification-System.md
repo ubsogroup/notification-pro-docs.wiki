@@ -99,5 +99,5 @@ Customers see the final notification banner.
 ## Related Topics
 
 - [System Architecture & Data Flow](System-Architecture-and-Data-Flow) - Technical details of how notifications work
-- [Creating Your First Notification Banner](Creating-Your-First-Notification-Banner) - Quick start guide
+- [Creating Your First Notification Banner](Creating%20Your%20First%20Notification%20Banner.md) - Quick start guide
 - [Adding Interactive CTAs](Adding-Interactive-CTAs) - Learn to add clickable buttons

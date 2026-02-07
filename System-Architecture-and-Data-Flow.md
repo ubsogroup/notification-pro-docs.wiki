@@ -226,4 +226,4 @@ This flow demonstrates how a notification travels from merchant configuration th
 
 - [What is the Storefront Notification System?](What-is-the-Storefront-Notification-System) - Overview and use cases
 - [Installing Notification PRO](Installing-Notification-PRO) - How to add the app to your store
-- [System Limitations & Dependencies](System-Limitations-and-Dependencies) - Technical constraints
+- [System Limitations & Dependencies](System%20Limitations%20and%20Dependencies.md) - Technical constraints

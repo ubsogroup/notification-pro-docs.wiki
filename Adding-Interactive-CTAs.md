@@ -3,7 +3,7 @@
 ## Summary
 
 This task shows you how to add interactive Call-to-Action (CTA) buttons to your notifications. CTAs are clickable buttons that appear within the notification dropdown, allowing you to create multiple action options for customers (e.g., "Shop Now", "Learn More", "View Details").
-![CTA](https://github.com/ubsogroup/notification-pro-docs/blob/main/images/CTA)
+![CTA](https://github.com/ubsogroup/notification-pro-docs/blob/main/images/CTA.png?raw=true)
 
 ## Prerequisites
 
@@ -89,6 +89,6 @@ CTAs: **"Shop Cases"**
 
 ## Related Topics
 
-- [Creating Your First Notification Banner](Creating-Your-First-Notification-Banner)
+- [Creating Your First Notification Banner](Creating%20Your%20First%20Notification%20Banner.md)
 - [Visual Customization](Visual-Customization)
-- [Configuration Reference Guide](Configuration-Reference-Guide)
+- [Configuration Reference Guide](Configuration%20Reference%20Guide.md)
