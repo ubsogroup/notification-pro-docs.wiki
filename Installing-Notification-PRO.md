@@ -75,7 +75,7 @@ Before installing, review the app information:
 
 3. **Review customer ratings and reviews** to understand other merchants' experiences
 
-![Screenshot: Notification PRO app listing page]
+![Notification PRO app listing page](https://github.com/ubsogroup/notification-pro-docs/blob/main/images/Shopify%20Storefront.png)
 
 ---
 
