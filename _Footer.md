@@ -4,7 +4,7 @@
 - [Home](Home)
 
 **Concepts**
-- [What is the System?](What%20Is%20Notification%20Pro.md)
+- [[What Is Notification Pro]]
 - [System Architecture](System-Architecture-and-Data-Flow)
 
 **Tasks**
