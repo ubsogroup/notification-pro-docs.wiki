@@ -64,10 +64,8 @@ Shopify Developers and Technical Integrators
 ### Documentation Goals
 
 1. Reduce configuration time from 30+ minutes to under 10 minutes
-2. Increase advanced feature adoption from <20% to >60%
-3. Provide technical foundation for developer confidence
-4. Decrease support burden by 50%
-5. Improve user satisfaction and app store ratings
+2. Provide technical foundation for developer confidence
+3. Decrease support burden by 50%
 
 ### Proposed 12 Topics
 
@@ -97,20 +95,3 @@ Shopify Developers and Technical Integrators
 Two endpoints documented in Swagger:
 - `GET /notifications` - Retrieve active banner configurations
 - `POST /settings` - Update display preferences via API
-
-### Content Guidelines
-
-- Use instructor's template structure (Summary → Details → Example for Concepts; Summary → Prerequisites → Steps → Result → Example for Tasks)
-- Include screenshots and diagrams throughout
-- Minimum 2-3 screenshots per task page
-- Numbered steps for all procedures
-- Tables for reference information
-- Consistent formatting across all pages
-
-## Expected Outcomes
-
-- **Time to first notification**: Reduced from 20+ minutes to <5 minutes
-- **Advanced feature usage**: Increased from 20% to 60%+
-- **Support tickets**: Decreased by 50%
-- **User satisfaction**: App store rating improvement from 5.0 (5 reviews) to maintained 5.0 with 20+ reviews
-- **Developer confidence**: Measurable through API adoption and integration questions
