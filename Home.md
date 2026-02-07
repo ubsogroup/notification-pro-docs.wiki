@@ -2,6 +2,10 @@
 
 Drive more sales with customizable storefront notifications. This documentation covers everything you need to install, configure, and optimize Notification PRO for your Shopify store.
 
+![Indications of Notification Pro](https://github.com/ubsogroup/notification-pro-docs/blob/main/images/notification%20pro%20preview.png?raw=true)
+
+*Figure 1: Demo Preview of Notification Pro*
+
 ## Quick Start
 
 New to Notification PRO? Set it up in under 10 minutes:
