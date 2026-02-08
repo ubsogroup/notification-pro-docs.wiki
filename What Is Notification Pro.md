@@ -33,6 +33,7 @@ This means:
 ### 1. In **Shopify Admin**
 
 ![Shopify admin](https://cdn.shopify.com/s/files/1/0249/6376/files/ShopifyAlerts.gif?v=1748194811)
+*Figure 1: Shopify Admin*
 
 Merchants configure:
 - Notification text
@@ -42,6 +43,8 @@ Merchants configure:
 - Localization
 ### 2. In **Theme Editor (Customize)**
 ![theme editor](https://cdn.shopify.com/shopifycloud/help-center/manual/themes/theme-editor/double-sidebar.gif)
+*Figure 2: Shopify Theme Editor*
+
 Merchants preview the banner on their storefront.  
 The app exposes blocks (components) that are inserted into the store’s theme.
 ### 3. In **Storefront**
@@ -78,7 +81,7 @@ Customers see the final notification banner.
            └──────────────────────────────┘
 
 ```
-
+*Figure 3: Diagram of a Very Simple Shopify Architecture*
 
 
 ## How It Compares to Alternatives

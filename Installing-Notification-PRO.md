@@ -8,6 +8,8 @@ Watch this less than 2 minutes video on Youtube [Step 1: Installation](https://y
 
 [![How to install the notification widget](https://img.youtube.com/vi/7gDTbF4P9y8/0.jpg)](https://youtu.be/7gDTbF4P9y8)
 
+*Figure 1: Youtube thumbnail of Installation Video*
+
 ## Prerequisites
 
 Before installing Notification PRO, ensure you have:
@@ -35,6 +37,9 @@ Before installing Notification PRO, ensure you have:
 
 3. Locate **"Notification PRO"** in the search results
    ![Notification PRO app listing page](https://github.com/ubsogroup/notification-pro-docs/raw/main/images/search%20result.png)
+   
+   *Figure 2: Search Result for Notification Pro*
+   
    - Look for the app icon (notification bell design)
    - Verify developer: **UBSO CO., LTD.**
 
@@ -42,6 +47,8 @@ Before installing Notification PRO, ensure you have:
 
    *Alternative:* Navigate directly to https://apps.shopify.com/notification-app-1
    ![Notification PRO store front](https://github.com/ubsogroup/notification-pro-docs/blob/main/images/Shopify%20Storefront.png?raw=true)
+   
+   *Figure 3: App Listing of Notification Pro*
 
 
 ### Step 3: Install the App
