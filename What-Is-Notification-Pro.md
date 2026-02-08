@@ -43,6 +43,7 @@ Merchants configure:
 - Localization
 ### 2. In **Theme Editor (Customize)**
 ![theme editor](https://cdn.shopify.com/shopifycloud/help-center/manual/themes/theme-editor/double-sidebar.gif)
+
 *Figure 2: Shopify Theme Editor*
 
 Merchants preview the banner on their storefront.  
