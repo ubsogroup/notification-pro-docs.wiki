@@ -33,6 +33,7 @@ This means:
 ### 1. In **Shopify Admin**
 
 ![Shopify admin](https://cdn.shopify.com/s/files/1/0249/6376/files/ShopifyAlerts.gif?v=1748194811)
+
 *Figure 1: Shopify Admin*
 
 Merchants configure:
